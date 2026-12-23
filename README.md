@@ -1,4 +1,4 @@
-# Hi, I'm Tarun Kumar Matcha 👋
+# Hi, I'm Tarun  👋
 
 ### Python Developer | Data Engineer | RAG & LLM Applications
 
