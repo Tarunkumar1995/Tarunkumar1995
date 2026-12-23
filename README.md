@@ -43,4 +43,4 @@ A document-based question-answering application built using RAG to answer person
 ### 🤝 Connect With Me
 
 - GitHub: [Tarunkumar1995](https://github.com/Tarunkumar1995)
-- LinkedIn: [Add your LinkedIn profile URL]
+
